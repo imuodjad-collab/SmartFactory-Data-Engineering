@@ -1,0 +1,26 @@
+# Smart Factory roadmap
+
+- [x] V0.1 — Project initialization
+- [ ] V0.2 — Application layout and persistent sidebar
+- [ ] V0.3 — Initial interactive 3D environment
+- [ ] V0.4 — Building interactions and camera navigation
+- [ ] V1.0 — Database and backend foundation
+- [ ] V1.1 — Data ingestion
+- [ ] V1.2 — Data profiling
+- [ ] V1.3 — Interactive cleaning
+- [ ] V1.4 — Validation and quarantine
+- [ ] V1.5 — Versioning and approval
+- [ ] V2.0 — Storage architecture
+- [ ] V2.1 — SQL transformations
+- [ ] V2.2 — Data warehouse
+- [ ] V2.3 — Visual schema designer
+- [ ] V2.4 — Data lineage and rollback
+- [ ] V3.0 — Analytics
+- [ ] V3.1 — Dashboard builder
+- [ ] V3.2 — Statistical analysis
+- [ ] V3.3 — Machine learning laboratory
+- [ ] V4.0 — Pipeline orchestration
+- [ ] V4.1 — Automation and scheduling
+- [ ] V4.2 — Authentication and permissions
+- [ ] V5.0 — Docker and deployment
+- [ ] V5.1 — Optimization and final documentation

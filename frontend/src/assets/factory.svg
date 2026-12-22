@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180">
+<defs>
+<pattern id="grid" width="48" height="24" patternUnits="userSpaceOnUse"><path d="M0 0L48 24M48 0L0 24" stroke="#73bce5" opacity=".16" fill="none"/></pattern>
+<linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".5" stop-color="white"/></linearGradient>
+<mask id="edge"><rect width="100%" height="100%" fill="url(#fade)"/></mask>
+<g id="stack"><path d="M-8 0l3-70q5-4 10 0L8 0q-8 6-16 0" fill="#214459"/><path d="M-5-70q5 4 10 0m-11 9q6 4 12 0m-12 7q6 4 12 0"/></g>
+<g id="bay"><path d="M0 0v-36l26-27v50z" fill="#265470"/><path d="M0-36l-68-34 26-27 68 34z" fill="#214258"/><path d="M4-33l18-9v8L4-25z" fill="#5798b4"/></g>
+</defs>
+<rect width="100%" height="100%" fill="url(#grid)" mask="url(#edge)"/>
+<g fill="none" stroke="#73bde4" stroke-width="1" stroke-linejoin="round">
+<path d="M60 105l108 54 128-64-108-54zM60 105v5l108 54 128-64v-5" fill="#173449"/>
+<use href="#stack" x="200" y="89"/><use href="#stack" x="224" y="81"/>
+<path d="M100 102V66l26-27v14l26-27v14l26-27v50z" transform="translate(0 7)" fill="#25495e"/>
+<path d="M100 109V73l68 34v36z" fill="#1b394e"/>
+<use href="#bay" x="220" y="117"/><use href="#bay" x="194" y="130"/><use href="#bay" x="168" y="143"/>
+<path d="M106 112V91l20 10v21m5 3v-21l20 10v21M106 96l20 10m-20-5 20 10m-20-5 20 10m5-7 20 10m-20-5 20 10m-20-5 20 10"/>
+<path d="M229 121V97l29-15 20 10v24l-29 15z" fill="#214458"/><path d="M229 97l20 10 29-15m-29 15v24m6-22 18-9v6l-18 9z"/>
+</g></svg>
